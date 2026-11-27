@@ -1,0 +1,143 @@
+!pip install altair pandas vl-convert-python
+import pandas as pd
+import altair as alt
+from google.colab import files
+
+# Subir el archivo CSV
+uploaded = files.upload()
+
+# Leer el archivo
+nombre_archivo = next(iter(uploaded))
+df = pd.read_csv(nombre_archivo, encoding="utf-8-sig")
+
+# Revisar los primeros registros
+display(df.head())
+# Excluir las filas correspondientes a la edición cancelada de 2020
+datos = df[df["jugador"] != "Cancelado (COVID-19)"].copy()
+
+# Eliminar registros sin posición de cancha
+datos = datos.dropna(subset=["posicion_cancha"])
+
+# Definir el orden de las posiciones
+orden = ["Delantero", "Mediocampista", "Defensor", "Arquero"]
+
+# Contar todas las apariciones
+apariciones = (
+    datos["posicion_cancha"]
+    .value_counts()
+    .reindex(orden, fill_value=0)
+)
+
+# Contar ganadores (posición 1)
+ganadores = (
+    datos[datos["posicion"] == 1]["posicion_cancha"]
+    .value_counts()
+    .reindex(orden, fill_value=0)
+)
+
+# Crear tabla de resultados
+resultados = pd.DataFrame({
+    "Posición": orden,
+    "Apariciones": apariciones.values,
+    "Ganadores": ganadores.values
+})
+
+# Calcular porcentajes dentro de cada grupo
+resultados["% Apariciones"] = (
+    resultados["Apariciones"] / resultados["Apariciones"].sum() * 100
+)
+
+resultados["% Ganadores"] = (
+    resultados["Ganadores"] / resultados["Ganadores"].sum() * 100
+)
+
+display(resultados.round(1))
+# Convertir la tabla a formato largo
+grafico_datos = resultados.melt(
+    id_vars="Posición",
+    value_vars=["% Apariciones", "% Ganadores"],
+    var_name="Grupo",
+    value_name="Porcentaje"
+)
+
+# Agregar cantidades absolutas para los tooltips
+cantidades = resultados.melt(
+    id_vars="Posición",
+    value_vars=["Apariciones", "Ganadores"],
+    var_name="Variable",
+    value_name="Cantidad"
+)
+
+grafico_datos["Variable"] = grafico_datos["Grupo"].map({
+    "% Apariciones": "Apariciones",
+    "% Ganadores": "Ganadores"
+})
+
+grafico_datos = grafico_datos.merge(
+    cantidades,
+    on=["Posición", "Variable"]
+)
+
+grafico_datos
+barras = alt.Chart(grafico_datos).mark_bar(
+    cornerRadiusEnd=4
+).encode(
+    x=alt.X(
+        "Posición:N",
+        title="Posición en la cancha",
+        sort=orden,
+        axis=alt.Axis(labelAngle=0)
+    ),
+    xOffset=alt.XOffset("Grupo:N"),
+    y=alt.Y(
+        "Porcentaje:Q",
+        title="Participación dentro del grupo (%)",
+        scale=alt.Scale(domain=[0, 75]),
+        axis=alt.Axis(format=".0f")
+    ),
+    color=alt.Color(
+        "Grupo:N",
+        title="Grupo",
+        scale=alt.Scale(
+            domain=["% Apariciones", "% Ganadores"],
+            range=["#8BB8D8", "#E5A34D"]
+        ),
+        legend=alt.Legend(
+            labelExpr="datum.label === '% Apariciones' ? 'Todos los candidatos' : 'Ganadores'"
+        )
+    ),
+    tooltip=[
+        alt.Tooltip("Posición:N", title="Posición"),
+        alt.Tooltip("Grupo:N", title="Grupo"),
+        alt.Tooltip("Cantidad:Q", title="Cantidad"),
+        alt.Tooltip("Porcentaje:Q", title="Porcentaje", format=".1f")
+    ]
+)
+
+etiquetas = barras.mark_text(
+    dy=-8,
+    fontSize=12,
+    fontWeight="bold"
+).encode(
+    text=alt.Text("Porcentaje:Q", format=".1f")
+)
+
+grafico = (barras + etiquetas).properties(
+    title=alt.Title(
+        "El sesgo posicional del Balón de Oro",
+        subtitle="Distribución de los candidatos y ganadores según su posición en la cancha (1956–2025)"
+    ),
+    width=650,
+    height=400
+).configure_axis(
+    grid=True,
+    gridOpacity=0.2
+).configure_view(
+    strokeOpacity=0
+).configure_title(
+    fontSize=19,
+    subtitleFontSize=12,
+    anchor="start"
+)
+
+grafico
