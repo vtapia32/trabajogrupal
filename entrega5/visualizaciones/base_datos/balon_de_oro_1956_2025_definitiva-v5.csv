@@ -1,0 +1,263 @@
+año,posicion,jugador,nacionalidad,posicion_cancha,club_en_ese_año,jugo_en_mas_de_un_club,otros_clubes,gano_champions,gano_liga_nacional,gano_titulo_seleccion,competicion_liga,detalle_seleccion,otros_titulos
+1956,1,Stanley Matthews,Inglaterra,Delantero,Blackpool,0,,0.0,0.0,0.0,,,0.0
+1956,2,Alfredo Di Stefano,España,Delantero,Real Madrid,0,,1.0,0.0,0.0,,,0.0
+1956,3,Raymond Kopa,Francia,Delantero,Stade de Reims,1,Real Madrid,0.0,0.0,0.0,,,0.0
+1957,1,Alfredo Di Stefano,España,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga (Real Madrid),,0.0
+1957,2,Billy Wright,Inglaterra,Defensor,Wolverhampton,0,,0.0,0.0,0.0,,,0.0
+1957,3,Raymond Kopa,Francia,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga (Real Madrid),,1.0
+1958,1,Raymond Kopa,Francia,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga (Real Madrid),Mundial 1958: Participó (Francia),0.0
+1958,2,Helmut Rahn,Alemania,Delantero,Rot-Weiss Essen,0,,0.0,0.0,0.0,,Mundial 1958: Participó (Alemania),0.0
+1958,3,Just Fontaine,Francia,Delantero,Stade de Reims,0,,0.0,1.0,0.0,Ligue 1 (Stade de Reims),Mundial 1958: Participó (Francia),1.0
+1959,1,Alfredo Di Stefano,España,Delantero,Real Madrid,0,,1.0,0.0,0.0,,,0.0
+1959,2,Raymond Kopa,Francia,Delantero,Real Madrid,1,Stade de Reims,1.0,0.0,0.0,,,0.0
+1959,3,John Charles,Gales,Delantero,Juventus,0,,0.0,0.0,0.0,,,1.0
+1960,1,Luis Suárez,España,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga (Barcelona),Euro 1960: Participó (España),1.0
+1960,2,Ferenc Puskas,Hungría,Delantero,Real Madrid,0,,1.0,0.0,0.0,,Euro 1960: Participó (Hungría),1.0
+1960,3,Uwe Seeler,Alemania,Delantero,Hamburgo,0,,0.0,1.0,0.0,Oberliga Nord (Hamburgo),Euro 1960: Participó (Alemania),0.0
+1961,1,Omar Sívori,Italia,Delantero,Juventus,0,,0.0,1.0,0.0,Serie A (Juventus),,0.0
+1961,2,Luis Suárez,España,Delantero,Barcelona,1,Inter de Milan,0.0,0.0,0.0,,,0.0
+1961,3,Johnny Haynes,Inglaterra,Delantero,Fulham,0,,0.0,0.0,0.0,,,0.0
+1962,1,Josef Masopust,Checoslovaquia,Mediocampista,Dukla Prega,0,,0.0,1.0,0.0,1. Liga Checoslovaquia (Dukla Praga),Mundial 1962: Participó (Checoslovaquia),0.0
+1962,2,Eusebio,Portugal,Delantero,Benfica,0,,1.0,0.0,0.0,,Mundial 1962: Participó (Portugal),1.0
+1962,3,Karl-Heinz Schnellinger,Alemania,Defensor,Koln,0,,0.0,1.0,0.0,Oberliga West (FC Köln),Mundial 1962: Participó (Alemania),0.0
+1963,1,Lev Yashin,Union Sovietica,Arquero,Dinamo Moscú,0,,0.0,1.0,0.0,Primera División URSS (Dinamo Moscú),,0.0
+1963,2,Gianni Rivera,Italia,Mediocampista,Milan,0,,1.0,0.0,0.0,,,0.0
+1963,3,Jimmy Greaves,Inglaterra,Delantero,Tottenham Hotspur,0,,0.0,0.0,0.0,,,2.0
+1964,1,Denis Law,Escocia,Delantero,Manchester United,0,,0.0,0.0,0.0,,Euro 1964: Participó (Escocia),0.0
+1964,2,Luis Suárez,España,Delantero,Inter de Milan,0,,1.0,0.0,1.0,,Euro 1964: Campeón (España),1.0
+1964,3,Amancio Amaro,España,Delantero,Real Madrid,0,,0.0,1.0,1.0,La Liga (Real Madrid),Euro 1964: Campeón (España),0.0
+1965,1,Eusebio,Portugal,Delantero,Benfica,0,,0.0,1.0,0.0,Primeira Liga (Benfica),,0.0
+1965,2,Giacinto Facchetti,Italia,Defensor,Inter de Milan,0,,1.0,1.0,0.0,Serie A (Inter de Milán),,1.0
+1965,3,Luis Suárez,España,Delantero,Inter de Milan,0,,1.0,1.0,0.0,Serie A (Inter de Milán),,1.0
+1966,1,Bobby Charlton,Inglaterra,Delantero,Manchester United,0,,0.0,0.0,1.0,,Mundial 1966: Campeón (Inglaterra),0.0
+1966,2,Eusebio,Portugal,Delantero,Benfica,0,,0.0,0.0,0.0,,Mundial 1966: Participó (Portugal),0.0
+1966,3,Franz Beckenbauer,Alemania,Defensor,Bayern Munich,0,,0.0,0.0,0.0,,Mundial 1966: Participó (Alemania),1.0
+1967,1,Florian Albert,Hungría,Delantero,Ferencvaros,0,,0.0,1.0,0.0,NB I Hungría (Ferencváros),,0.0
+1967,2,Bobby Charlton,Inglaterra,Delantero,Manchester United,0,,0.0,1.0,0.0,First Division (Manchester United),,1.0
+1967,3,Jimmy Johnstone,Escocia,Delantero,Celtic,0,,1.0,1.0,0.0,Scottish First Division (Celtic),,3.0
+1968,1,George Best,Irlanda del Norte,Delantero,Manchester United,0,,1.0,0.0,0.0,,Euro 1968: Participó (Irlanda del Norte),0.0
+1968,2,Bobby Charlton,Inglaterra,Delantero,Manchester United,0,,1.0,0.0,0.0,,Euro 1968: Participó (Inglaterra),0.0
+1968,3,Dragan Dzajic,Yugoslavia,Delantero,Estrella Roja,0,,0.0,1.0,0.0,Primera Liga Yugoslavia (Estrella Roja),Euro 1968: Participó (Yugoslavia),1.0
+1969,1,Gianni Rivera,Italia,Mediocampista,Milan,0,,1.0,0.0,0.0,,,1.0
+1969,2,Luigi Riva,Italia,Delantero,Cagliari,0,,0.0,0.0,0.0,,,0.0
+1969,3,Gerd Muller,Alemania,Delantero,Bayern Munich,0,,0.0,1.0,0.0,Bundesliga (Bayern Múnich),,1.0
+1970,1,Gerd Muller,Alemania,Delantero,Bayern Munich,0,,0.0,0.0,0.0,,Mundial 1970: Participó (Alemania),0.0
+1970,2,Bobby Moore,Inglaterra,Defensor,West Ham United,0,,0.0,0.0,0.0,,Mundial 1970: Participó (Inglaterra),0.0
+1970,3,Luigi Riva,Italia,Delantero,Cagliari,0,,0.0,1.0,0.0,Serie A (Cagliari),Mundial 1970: Participó (Italia),0.0
+1971,1,Johan Cruyff,Paises Bajos,Mediocampista,Ajax,0,,1.0,0.0,0.0,,,0.0
+1971,2,Sandro Mazzola,Italia,Delantero,Inter de Milan,0,,0.0,1.0,0.0,Serie A (Inter de Milán),,0.0
+1971,3,George Best,Irlanda del Norte,Delantero,Manchester United,0,,0.0,0.0,0.0,,,0.0
+1972,1,Franz Beckenbauer,Alemania,Defensor,Bayern Munich,0,,0.0,1.0,1.0,Bundesliga (Bayern Múnich),Euro 1972: Campeón (Alemania),0.0
+1972,2,Gerd Muller,Alemania,Delantero,Bayern Munich,0,,0.0,1.0,1.0,Bundesliga (Bayern Múnich),Euro 1972: Campeón (Alemania),0.0
+1972,3,Gunter Netzer,Alemania,Mediocampista,Borussia Dortmund,0,,0.0,0.0,1.0,,Euro 1972: Campeón (Alemania),0.0
+1973,1,Johan Cruyff,Paises Bajos,Mediocampista,Ajax,0,,1.0,1.0,0.0,Eredivisie (Ajax),,0.0
+1973,2,Dino Zoff,Italia,Arquero,Juventus,0,,0.0,1.0,0.0,Serie A (Juventus),,0.0
+1973,3,Gerd Muller,Alemania,Delantero,Bayern Munich,0,,0.0,1.0,0.0,Bundesliga (Bayern Múnich),,0.0
+1974,1,Johan Cruyff,Paises Bajos,Mediocampista,Barcelona,0,,0.0,1.0,0.0,La Liga (Barcelona),Mundial 1974: Participó (Paises Bajos),0.0
+1974,2,Franz Beckenbauer,Alemania,Defensor,Bayern Munich,0,,1.0,0.0,1.0,,Mundial 1974: Campeón (Alemania),0.0
+1974,3,Kazimierz Deyna,Polonia,Mediocampista,Legia Varsovia,0,,0.0,0.0,0.0,,Mundial 1974: Participó (Polonia),0.0
+1975,1,Oleg Blojin,Union Sovietica,Delantero,Dynamo Kiev,0,,0.0,1.0,0.0,Primera División URSS (Dynamo Kiev),,2.0
+1975,2,Franz Beckenbauer,Alemania,Defensor,Bayern Munich,0,,1.0,0.0,0.0,,,0.0
+1975,3,Johan Cruyff,Paises Bajos,Mediocampista,Barcelona,0,,0.0,0.0,0.0,,,0.0
+1976,1,Franz Beckenbauer,Alemania,Defensor,Bayern Munich,0,,1.0,0.0,0.0,,Euro 1976: Participó (Alemania),1.0
+1976,2,Rob Rensenbrick,Paises Bajos,Delantero,Anderlecht,0,,0.0,0.0,0.0,,Euro 1976: Participó (Paises Bajos),3.0
+1976,3,Ivo Viktor,Checoslovaquia,Arquero,Dukla Prega,0,,0.0,0.0,1.0,,Euro 1976: Campeón (Checoslovaquia),0.0
+1977,1,Allan Simonsen,Dinamarca,Delantero,Borussia Monchengladbach,0,,0.0,1.0,0.0,Bundesliga (Borussia Mönchengladbach),,0.0
+1977,2,Kevin Keegan,Inglaterra,Delantero,Liverpool,1,Hamburgo,1.0,1.0,0.0,First Division (Liverpool),,0.0
+1977,3,Michel Platini,Francia,Mediocampista,Nancy,1,Lorraine,0.0,0.0,0.0,,,0.0
+1978,1,Kevin Keegan,Inglaterra,Delantero,Hamburgo,0,,0.0,0.0,0.0,,Mundial 1978: Participó (Inglaterra),0.0
+1978,2,Hans Krankl,Austria,Delantero,Rapid Viena,1,Barcelona,0.0,0.0,0.0,,Mundial 1978: Participó (Austria),0.0
+1978,3,Rob Rensenbrick,Paises Bajos,Delantero,Anderlecht,0,,0.0,0.0,0.0,,Mundial 1978: Participó (Paises Bajos),2.0
+1979,1,Kevin Keegan,Inglaterra,Delantero,Hamburgo,0,,0.0,1.0,0.0,Bundesliga (Hamburgo),,0.0
+1979,2,Karl-Heinz Rummenigge,Alemania,Delantero,Bayern Munich,0,,0.0,0.0,0.0,,,0.0
+1979,3,Ruud Krol,Paises Bajos,Defensor,Ajax,0,,0.0,1.0,0.0,Eredivisie (Ajax),,1.0
+1980,1,Karl-Heinz Rummenigge,Alemania,Delantero,Bayern Munich,0,,0.0,0.0,1.0,,Euro 1980: Campeón (Alemania),0.0
+1980,2,Bernd Schuster,Alemania,Mediocampista,Koln,1,Barcelona,0.0,0.0,1.0,,Euro 1980: Campeón (Alemania),0.0
+1980,3,Michel Platini,Francia,Mediocampista,Saint-Etienne,0,,0.0,1.0,0.0,Ligue 1 (Saint-Étienne),Euro 1980: Participó (Francia),0.0
+1981,1,Karl-Heinz Rummenigge,Alemania,Delantero,Bayern Munich,0,,0.0,1.0,0.0,Bundesliga (Bayern Múnich),,0.0
+1981,2,Paul Breitner,Alemania,Mediocampista,Bayern Munich,0,,0.0,1.0,0.0,Bundesliga (Bayern Múnich),,0.0
+1981,3,Bernd Schuster,Alemania,Mediocampista,Barcelona,0,,0.0,0.0,0.0,,,1.0
+1982,1,Paolo Rossi,Italia,Delantero,Juventus,0,,0.0,1.0,1.0,Serie A (Juventus),Mundial 1982: Campeón (Italia),0.0
+1982,2,Alain Giresse,Francia,Mediocampista,Girondins de Burdeos,0,,0.0,0.0,0.0,,Mundial 1982: Participó (Francia),0.0
+1982,3,Zbigniew Boniek,Polonia,Delantero,Widzew Lodz,1,Juventus,0.0,1.0,0.0,Ekstraklasa (Widzew Łódź),Mundial 1982: Participó (Polonia),0.0
+1983,1,Michel Platini,Francia,Mediocampista,Juventus,0,,0.0,0.0,0.0,,,1.0
+1983,2,Kenny Dalglish,Escocia,Delantero,Liverpool,0,,0.0,1.0,0.0,First Division (Liverpool),,1.0
+1983,3,Allan Simonsen,Dinamarca,Delantero,Charlton Athletic,1,Velje,0.0,0.0,0.0,,,0.0
+1984,1,Michel Platini,Francia,Mediocampista,Juventus,0,,0.0,1.0,1.0,Serie A (Juventus),Euro 1984: Campeón (Francia),2.0
+1984,2,Jean Tigana,Francia,Mediocampista,Girondins de Burdeos,0,,0.0,1.0,1.0,Ligue 1 (Girondins de Burdeos),Euro 1984: Campeón (Francia),0.0
+1984,3,Preben Elkjaer,Dinamarca,Delantero,Lokeren,1,Hellas Verona,0.0,0.0,0.0,,Euro 1984: Participó (Dinamarca),0.0
+1985,1,Michel Platini,Francia,Mediocampista,Juventus,0,,1.0,0.0,1.0,,Torneo selección 1985: Campeón (Francia),1.0
+1985,2,Preben Elkjaer,Dinamarca,Delantero,Hellas Verona,0,,0.0,1.0,0.0,Serie A (Hellas Verona),,0.0
+1985,3,Bernd Schuster,Alemania,Mediocampista,Barcelona,0,,0.0,1.0,0.0,La Liga (Barcelona),,0.0
+1986,1,Igor Belanov,Union Sovietica,Delantero,Dynamo Kiev,0,,0.0,0.0,0.0,,Mundial 1986: Participó (Union Sovietica),1.0
+1986,2,Gary Lineker,Inglaterra,Delantero,Everton,1,Barcelona,0.0,0.0,0.0,,Mundial 1986: Participó (Inglaterra),0.0
+1986,3,Emilio Butragueño,España,Delantero,Real Madrid,0,,0.0,1.0,0.0,La Liga (Real Madrid),Mundial 1986: Participó (España),1.0
+1987,1,Ruud Gullit,Paises Bajos,Mediocampista,PSV Eindhoven,1,Milan,0.0,1.0,0.0,Eredivisie (PSV Eindhoven),,0.0
+1987,2,Paulo Futre,Portugal,Delantero,Porto,1,Atletico de Madrid,1.0,0.0,0.0,,,2.0
+1987,3,Emilio Butragueño,España,Delantero,Real Madrid,0,,0.0,1.0,0.0,La Liga (Real Madrid),,0.0
+1988,1,Marco van Basten,Paises Bajos,Delantero,Milan,0,,0.0,0.0,1.0,,Euro 1988: Campeón (Paises Bajos),0.0
+1988,2,Ruud Gullit,Paises Bajos,Mediocampista,Milan,0,,0.0,1.0,1.0,Serie A (AC Milan),Euro 1988: Campeón (Paises Bajos),1.0
+1988,3,Frank Rijkaard,Paises Bajos,Mediocampista,Real Zaragoza,1,Milan,0.0,0.0,1.0,,Euro 1988: Campeón (Paises Bajos),0.0
+1989,1,Marco van Basten,Paises Bajos,Delantero,Milan,0,,1.0,0.0,0.0,,,2.0
+1989,2,Franco Baresi,Italia,Defensor,Milan,0,,1.0,0.0,0.0,,,2.0
+1989,3,Frank Rijkaard,Paises Bajos,Mediocampista,Milan,0,,1.0,0.0,0.0,,,3.0
+1990,1,Lothar Matthaus,Alemania,Mediocampista,Inter de Milan,0,,0.0,0.0,1.0,,Mundial 1990: Campeón (Alemania),0.0
+1990,2,Salvatore Schillaci,Italia,Delantero,Juventus,0,,0.0,0.0,0.0,,Mundial 1990: Participó (Italia),2.0
+1990,3,Andreas Brehme,Alemania,Defensor,Inter de Milan,0,,0.0,0.0,1.0,,Mundial 1990: Campeón (Alemania),0.0
+1991,1,Jean-Pierre Papin,Francia,Delantero,Olympique de Marsella,0,,0.0,1.0,0.0,Ligue 1 (Olympique de Marsella),,0.0
+1991,2,Darko Savecevic,Yugoslavia,Mediocampista,Estrella Roja,0,,1.0,1.0,0.0,Primera Liga Yugoslavia (Estrella Roja),,1.0
+1991,3,Lothar Matthaus,Alemania,Mediocampista,Inter de Milan,0,,0.0,0.0,0.0,,,1.0
+1992,1,Marco van Basten,Paises Bajos,Delantero,Milan,0,,0.0,1.0,0.0,Serie A (AC Milan),Euro 1992: Participó (Paises Bajos),1.0
+1992,2,Hristo Stoichkov,Bulgaria,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga (Barcelona),Euro 1992: Participó (Bulgaria),1.0
+1992,3,Dennis Bergkamp,Paises Bajos,Delantero,Ajax,0,,0.0,0.0,0.0,,Euro 1992: Participó (Paises Bajos),1.0
+1993,1,Roberto Baggio,Italia,Delantero,Juventus,0,,0.0,0.0,0.0,,,1.0
+1993,2,Dennis Bergkamp,Paises Bajos,Delantero,Ajax,1,Inter de Milan,0.0,0.0,0.0,,,1.0
+1993,3,Eric Cantona,Francia,Delantero,Manchester United,0,,0.0,1.0,0.0,Premier League (Manchester United),,0.0
+1994,1,Hristo Stoichkov,Bulgaria,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga (Barcelona),Mundial 1994: Participó (Bulgaria),0.0
+1994,2,Roberto Baggio,Italia,Delantero,Juventus,0,,0.0,0.0,0.0,,Mundial 1994: Participó (Italia),0.0
+1994,3,Paolo Maldini,Italia,Defensor,Milan,0,,1.0,1.0,0.0,Serie A (AC Milan),Mundial 1994: Participó (Italia),2.0
+1995,1,George Weah,Liberia,Delantero,Paris Saint-Germain,1,Milan,0.0,0.0,0.0,,,2.0
+1995,2,Jurgen Klinsmann,Alemania,Delantero,Tottenham Hotspur,1,Bayern,0.0,0.0,0.0,,,0.0
+1995,3,Jari Litmanen,Finlandia,Delantero,Ajax,0,,1.0,1.0,0.0,Eredivisie (Ajax),,3.0
+1996,1,Matthias Sammer,Alemania,Defensor,Borussia Dortmund,0,,0.0,1.0,1.0,Bundesliga (Borussia Dortmund),Euro 1996: Campeón (Alemania),1.0
+1996,2,Ronaldo,Brasil,Delantero,PSV Eindhoven,1,Barcelona,0.0,0.0,0.0,,Euro 1996: Participó (Brasil),2.0
+1996,3,Alan Shearer,Inglaterra,Delantero,Blackburn Rovers,1,Newcastle,0.0,0.0,0.0,,Euro 1996: Participó (Inglaterra),0.0
+1997,1,Ronaldo,Brasil,Delantero,Barcelona,1,Inter de Milan,0.0,0.0,2.0,,,3.0
+1997,2,Predrag Mijatovic,Serbia y Montenegro,Delantero,Real Madrid,0,,0.0,1.0,0.0,La Liga (Real Madrid),,1.0
+1997,3,Zinedine Zidane,Francia,Mediocampista,Juventus,0,,0.0,1.0,0.0,Serie A (Juventus),,1.0
+1998,1,Zinedine Zidane,Francia,Mediocampista,Juventus,0,,0.0,1.0,1.0,Serie A (Juventus),Mundial 1998: Campeón (Francia),0.0
+1998,2,Davor Suker,Croacia,Delantero,Real Madrid,0,,1.0,0.0,0.0,,Mundial 1998: Participó (Croacia),1.0
+1998,3,Ronaldo,Brasil,Delantero,Inter de Milan,0,,0.0,0.0,0.0,,Mundial 1998: Participó (Brasil),1.0
+1999,1,Rivaldo,Brasil,Delantero,Barcelona,0,,0.0,1.0,1.0,La Liga (Barcelona),Torneo selección 1999: Campeón (Brasil),0.0
+1999,2,David Beckham,Inglaterra,Mediocampista,Manchester United,0,,1.0,1.0,0.0,Premier League (Manchester United),,2.0
+1999,3,Andriy Shevchenko,Ucrania,Delantero,Dynamo Kiev,1,Milan,0.0,1.0,0.0,Vyshcha Liha (Dynamo Kiev),,1.0
+2000,1,Luís Figo,Portugal,Mediocampista,Real Madrid,1,Barcelona,0.0,1.0,0.0,La Liga,Euro 2000: Semifinal (Portugal),
+2000,2,Zinedine Zidane,Francia,Mediocampista,Juventus,0,,0.0,0.0,1.0,,Euro 2000: Campeón (Francia),
+2000,3,Andriy Shevchenko,Ucrania,Delantero,AC Milan,0,,0.0,0.0,0.0,,Euro 2000: No clasificó,
+2000,4,Lilian Thuram,Francia,Defensor,Parma,0,,0.0,0.0,1.0,,Euro 2000: Campeón (Francia),
+2000,5,Rivaldo,Brasil,Delantero,Barcelona,0,,0.0,0.0,0.0,,Sin torneo de selección oficial,
+2001,1,Michael Owen,Inglaterra,Delantero,Liverpool,0,,0.0,0.0,0.0,,Copa América 2001: N/A,
+2001,2,Raúl González,España,Delantero,Real Madrid,0,,0.0,1.0,0.0,La Liga,,
+2001,3,Oliver Kahn,Alemania,Arquero,Bayern Múnich,0,,1.0,1.0,0.0,Bundesliga,,
+2001,4,David Beckham,Inglaterra,Mediocampista,Manchester United,0,,0.0,1.0,0.0,Premier League,,
+2001,5,Francesco Totti,Italia,Delantero,AS Roma,0,,0.0,1.0,0.0,Serie A,,
+2002,1,Ronaldo Nazário,Brasil,Delantero,Real Madrid,1,Inter Milan,0.0,0.0,1.0,,Mundial 2002: Campeón (Brasil),
+2002,2,Oliver Kahn,Alemania,Arquero,Bayern Múnich,0,,0.0,0.0,0.0,,Mundial 2002: Subcampeón (Alemania),
+2002,3,Zinedine Zidane,Francia,Mediocampista,Real Madrid,0,,1.0,0.0,0.0,,Mundial 2002: Fase de grupos (Francia),
+2002,4,Roberto Carlos,Brasil,Defensor,Real Madrid,0,,1.0,0.0,1.0,,Mundial 2002: Campeón (Brasil),
+2002,5,Rivaldo,Brasil,Delantero,AC Milan,1,Barcelona,0.0,0.0,1.0,,Mundial 2002: Campeón (Brasil),
+2003,1,Pavel Nedvěd,República Checa,Mediocampista,Juventus,0,,0.0,1.0,0.0,Serie A,,
+2003,2,Thierry Henry,Francia,Delantero,Arsenal,0,,0.0,0.0,1.0,,Copa Confederaciones 2003: Campeón,
+2003,3,Paolo Maldini,Italia,Defensor,AC Milan,0,,1.0,0.0,0.0,,,
+2003,4,Andriy Shevchenko,Ucrania,Delantero,AC Milan,0,,1.0,0.0,0.0,,,
+2003,5,Zinedine Zidane,Francia,Mediocampista,Real Madrid,0,,0.0,1.0,0.0,La Liga,,
+2004,1,Andriy Shevchenko,Ucrania,Delantero,AC Milan,0,,0.0,1.0,0.0,Serie A,Euro 2004: No clasificó / Copa América 2004,
+2004,2,Deco,Portugal,Mediocampista,Barcelona,1,Porto,1.0,1.0,0.0,Primeira Liga,Euro 2004: Subcampeón (Portugal),
+2004,3,Ronaldinho,Brasil,Delantero,Barcelona,0,,0.0,0.0,0.0,,Copa América 2004: No convocado,
+2004,4,Thierry Henry,Francia,Delantero,Arsenal,0,,0.0,1.0,0.0,Premier League,Euro 2004: Cuartos de final (Francia),
+2004,5,Theodoros Zagorakis,Grecia,Mediocampista,Bologna,1,AEK Atenas,0.0,0.0,1.0,,Euro 2004: Campeón (Grecia),
+2005,1,Ronaldinho,Brasil,Delantero,Barcelona,0,,0.0,1.0,1.0,La Liga,Copa Confederaciones 2005: Campeón,
+2005,2,Frank Lampard,Inglaterra,Mediocampista,Chelsea,0,,0.0,1.0,0.0,Premier League,,
+2005,3,Steven Gerrard,Inglaterra,Mediocampista,Liverpool,0,,1.0,0.0,0.0,,,
+2005,4,Thierry Henry,Francia,Delantero,Arsenal,0,,0.0,0.0,0.0,,,
+2005,5,Andriy Shevchenko,Ucrania,Delantero,AC Milan,0,,0.0,0.0,0.0,,,
+2006,1,Fabio Cannavaro,Italia,Defensor,Real Madrid,1,Juventus,0.0,1.0,1.0,Serie A - despojado,Mundial 2006: Campeón (Italia),
+2006,2,Gianluigi Buffon,Italia,Arquero,Juventus,0,,0.0,1.0,1.0,Serie A - despojado,Mundial 2006: Campeón (Italia),
+2006,3,Thierry Henry,Francia,Delantero,Arsenal,0,,0.0,0.0,0.0,,Mundial 2006: Subcampeón (Francia),
+2006,4,Ronaldinho,Brasil,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,Mundial 2006: Cuartos de final (Brasil),
+2006,5,Zinedine Zidane,Francia,Mediocampista,Real Madrid,0,,0.0,0.0,0.0,,Mundial 2006: Subcampeón (Francia),
+2007,1,Kaká,Brasil,Mediocampista,AC Milan,0,,1.0,0.0,0.0,,Copa América 2007: No asistió,
+2007,2,Cristiano Ronaldo,Portugal,Delantero,Manchester United,0,,0.0,1.0,0.0,Premier League,,
+2007,3,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,0.0,0.0,,Copa América 2007: Subcampeón (Argentina),
+2007,4,Didier Drogba,Costa de Marfil,Delantero,Chelsea,0,,0.0,0.0,0.0,,Copa África 2006: Subcampeón,
+2007,5,Andrea Pirlo,Italia,Mediocampista,AC Milan,0,,1.0,0.0,0.0,,,
+2008,1,Cristiano Ronaldo,Portugal,Delantero,Manchester United,0,,1.0,1.0,0.0,Premier League,Euro 2008: Cuartos de final (Portugal),
+2008,2,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,0.0,0.0,,Juegos Olímpicos 2008: Oro (Argentina),
+2008,3,Fernando Torres,España,Delantero,Liverpool,0,,0.0,0.0,1.0,,Euro 2008: Campeón (España),
+2008,4,Iker Casillas,España,Arquero,Real Madrid,0,,0.0,1.0,1.0,La Liga,Euro 2008: Campeón (España),
+2008,5,Xavi Hernández,España,Mediocampista,Barcelona,0,,0.0,0.0,1.0,,Euro 2008: Campeón (España),
+2009,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,,
+2009,2,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,1,Man Utd,0.0,1.0,0.0,Premier League,,
+2009,3,Xavi Hernández,España,Mediocampista,Barcelona,0,,1.0,1.0,0.0,La Liga,,
+2009,4,Andrés Iniesta,España,Mediocampista,Barcelona,0,,1.0,1.0,0.0,La Liga,,
+2009,5,Samuel Eto'o,Camerún,Delantero,Inter Milan,1,Barcelona,1.0,1.0,0.0,La Liga,,
+2010,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Mundial 2010: Cuartos de final (Argentina),
+2010,2,Andrés Iniesta,España,Mediocampista,Barcelona,0,,0.0,1.0,1.0,La Liga,Mundial 2010: Campeón (España),
+2010,3,Xavi Hernández,España,Mediocampista,Barcelona,0,,0.0,1.0,1.0,La Liga,Mundial 2010: Campeón (España),
+2010,4,Wesley Sneijder,Países Bajos,Mediocampista,Inter Milan,0,,1.0,1.0,0.0,Serie A,Mundial 2010: Subcampeón (Países Bajos),
+2010,5,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,0.0,0.0,0.0,,Mundial 2010: Octavos de final (Portugal),
+2011,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,Copa América 2011: Cuartos de final (Argentina),
+2011,2,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,0.0,0.0,0.0,,,
+2011,3,Xavi Hernández,España,Mediocampista,Barcelona,0,,1.0,1.0,0.0,La Liga,,
+2011,4,Andrés Iniesta,España,Mediocampista,Barcelona,0,,1.0,1.0,0.0,La Liga,,
+2011,5,Wayne Rooney,Inglaterra,Delantero,Manchester United,0,,0.0,1.0,0.0,Premier League,,
+2012,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,0.0,0.0,,Euro 2012: N/A,
+2012,2,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,0.0,1.0,0.0,La Liga,Euro 2012: Semifinal (Portugal),
+2012,3,Andrés Iniesta,España,Mediocampista,Barcelona,0,,0.0,0.0,1.0,,Euro 2012: Campeón (España),
+2012,4,Xavi Hernández,España,Mediocampista,Barcelona,0,,0.0,0.0,1.0,,Euro 2012: Campeón (España),
+2012,5,Radamel Falcao,Colombia,Delantero,Atlético de Madrid,0,,0.0,0.0,0.0,,,
+2013,1,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,0.0,0.0,0.0,,,
+2013,2,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,,
+2013,3,Franck Ribéry,Francia,Mediocampista,Bayern Múnich,0,,1.0,1.0,0.0,Bundesliga,,
+2013,4,Zlatan Ibrahimović,Suecia,Delantero,Paris Saint-Germain,0,,0.0,1.0,0.0,Ligue 1,,
+2013,5,Neymar Jr.,Brasil,Delantero,Barcelona,1,Santos,0.0,0.0,1.0,,Copa Confederaciones 2013: Campeón (Brasil),
+2014,1,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,1.0,0.0,0.0,,Mundial 2014: Fase de grupos (Portugal),
+2014,2,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,0.0,0.0,,Mundial 2014: Subcampeón (Argentina),
+2014,3,Manuel Neuer,Alemania,Arquero,Bayern Múnich,0,,0.0,1.0,1.0,Bundesliga,Mundial 2014: Campeón (Alemania),
+2014,4,Arjen Robben,Países Bajos,Delantero,Bayern Múnich,0,,0.0,1.0,0.0,Bundesliga,Mundial 2014: Tercer lugar (Países Bajos),
+2014,5,Thomas Müller,Alemania,Delantero,Bayern Múnich,0,,0.0,1.0,1.0,Bundesliga,Mundial 2014: Campeón (Alemania),
+2015,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,Copa América 2015: Subcampeón (Argentina),
+2015,2,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,0.0,0.0,0.0,,,
+2015,3,Neymar Jr.,Brasil,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,Copa América 2015: Cuartos de final (Brasil),
+2015,4,Robert Lewandowski,Polonia,Delantero,Bayern Múnich,0,,0.0,1.0,0.0,Bundesliga,,
+2015,5,Luis Suárez,Uruguay,Delantero,Barcelona,0,,1.0,1.0,0.0,La Liga,Copa América 2015: Sancionado,
+2016,1,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,1.0,0.0,1.0,,Euro 2016: Campeón (Portugal),
+2016,2,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Copa América 2016: Subcampeón (Argentina),
+2016,3,Antoine Griezmann,Francia,Delantero,Atlético de Madrid,0,,0.0,0.0,0.0,,Euro 2016: Subcampeón (Francia),
+2016,4,Luis Suárez,Uruguay,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Copa América 2016: Fase de grupos (Uruguay),
+2016,5,Neymar Jr.,Brasil,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Juegos Olímpicos 2016: Oro (Brasil),
+2017,1,Cristiano Ronaldo,Portugal,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga,Copa Confederaciones 2017: Tercer lugar,
+2017,2,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,0.0,0.0,,,
+2017,3,Neymar Jr.,Brasil,Delantero,Paris Saint-Germain,1,Barcelona,0.0,0.0,0.0,,,
+2017,4,Gianluigi Buffon,Italia,Arquero,Juventus,0,,0.0,1.0,0.0,Serie A,,
+2017,5,Luka Modrić,Croacia,Mediocampista,Real Madrid,0,,1.0,1.0,0.0,La Liga,,
+2018,1,Luka Modrić,Croacia,Mediocampista,Real Madrid,0,,1.0,0.0,0.0,,Mundial 2018: Subcampeón (Croacia),
+2018,2,Cristiano Ronaldo,Portugal,Delantero,Juventus,1,Real Madrid,1.0,0.0,0.0,,Mundial 2018: Octavos de final (Portugal),
+2018,3,Antoine Griezmann,Francia,Delantero,Atlético de Madrid,0,,0.0,0.0,1.0,,Mundial 2018: Campeón (Francia),
+2018,4,Kylian Mbappé,Francia,Delantero,Paris Saint-Germain,0,,0.0,1.0,1.0,Ligue 1,Mundial 2018: Campeón (Francia),
+2018,5,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Mundial 2018: Octavos de final (Argentina),
+2019,1,Lionel Messi,Argentina,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,Copa América 2019: Tercer lugar (Argentina),
+2019,2,Virgil van Dijk,Países Bajos,Defensor,Liverpool,0,,1.0,0.0,0.0,,UEFA Nations League 2019: Subcampeón,
+2019,3,Cristiano Ronaldo,Portugal,Delantero,Juventus,0,,0.0,1.0,1.0,Serie A,UEFA Nations League 2019: Campeón (Portugal),
+2019,4,Sadio Mané,Senegal,Delantero,Liverpool,0,,1.0,0.0,0.0,,Copa África 2019: Subcampeón (Senegal),
+2019,5,Mohamed Salah,Egipto,Delantero,Liverpool,0,,1.0,0.0,0.0,,Copa África 2019: Octavos de final (Egipto),
+2020,1,Cancelado (COVID-19),-,,,0,,,,,,,
+2020,2,Cancelado (COVID-19),-,,,0,,,,,,,
+2020,3,Cancelado (COVID-19),-,,,0,,,,,,,
+2020,4,Cancelado (COVID-19),-,,,0,,,,,,,
+2020,5,Cancelado (COVID-19),-,,,0,,,,,,,
+2021,1,Lionel Messi,Argentina,Delantero,Paris Saint-Germain,1,Barcelona,0.0,0.0,1.0,,Copa América 2021: Campeón (Argentina),
+2021,2,Robert Lewandowski,Polonia,Delantero,Bayern Múnich,0,,0.0,1.0,0.0,Bundesliga,Euro 2020: Fase de grupos (Polonia),
+2021,3,Jorginho,Italia,Mediocampista,Chelsea,0,,1.0,0.0,1.0,,Euro 2020: Campeón (Italia),
+2021,4,Karim Benzema,Francia,Delantero,Real Madrid,0,,0.0,0.0,0.0,,Euro 2020: Octavos de final (Francia),
+2021,5,N'Golo Kanté,Francia,Mediocampista,Chelsea,0,,1.0,0.0,0.0,,Euro 2020: Octavos de final (Francia),
+2022,1,Karim Benzema,Francia,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga,N/A (Lesionado en Mundial),
+2022,2,Sadio Mané,Senegal,Delantero,Bayern Múnich,1,Liverpool,0.0,0.0,1.0,,Copa África 2021 (jugada en 2022): Campeón (Senegal),
+2022,3,Kevin De Bruyne,Bélgica,Mediocampista,Manchester City,0,,0.0,1.0,0.0,Premier League,,
+2022,4,Robert Lewandowski,Polonia,Delantero,Barcelona,1,Bayern Múnich,0.0,1.0,0.0,Bundesliga,,
+2022,5,Mohamed Salah,Egipto,Delantero,Liverpool,0,,0.0,0.0,0.0,,Copa África 2021: Subcampeón (Egipto),
+2023,1,Lionel Messi,Argentina,Delantero,Inter Miami,1,PSG,0.0,1.0,1.0,Ligue 1,Mundial 2022: Campeón (Argentina),
+2023,2,Erling Haaland,Noruega,Delantero,Manchester City,0,,1.0,1.0,0.0,Premier League,Mundial 2022: No clasificó,
+2023,3,Kylian Mbappé,Francia,Delantero,Paris Saint-Germain,0,,0.0,1.0,0.0,Ligue 1,Mundial 2022: Subcampeón (Francia),
+2023,4,Kevin De Bruyne,Bélgica,Mediocampista,Manchester City,0,,1.0,1.0,0.0,Premier League,Mundial 2022: Fase de grupos (Bélgica),
+2023,5,Rodri,España,Mediocampista,Manchester City,0,,1.0,1.0,0.0,Premier League,Mundial 2022: Octavos de final (España),
+2024,1,Rodri,España,Mediocampista,Manchester City,0,,0.0,1.0,1.0,Premier League,Euro 2024: Campeón (España),
+2024,2,Vinícius Júnior,Brasil,Delantero,Real Madrid,0,,1.0,1.0,0.0,La Liga,Copa América 2024: Cuartos de final (Brasil),
+2024,3,Jude Bellingham,Inglaterra,Mediocampista,Real Madrid,0,,1.0,1.0,0.0,La Liga,Euro 2024: Subcampeón (Inglaterra),
+2024,4,Dani Carvajal,España,Defensor,Real Madrid,0,,1.0,1.0,1.0,La Liga,Euro 2024: Campeón (España),
+2024,5,Erling Haaland,Noruega,Delantero,Manchester City,0,,0.0,1.0,0.0,Premier League,Euro 2024: No clasificó,
+2025,1,Ousmane Dembélé,Francia,Delantero,Paris Saint-Germain,0,,1.0,1.0,0.0,Ligue 1,,
+2025,2,Lamine Yamal,España,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,,
+2025,3,Kylian Mbappé,Francia,Delantero,Real Madrid,0,,0.0,0.0,0.0,,,
+2025,4,Raphinha,Brasil,Delantero,Barcelona,0,,0.0,1.0,0.0,La Liga,,
+2025,5,Mohamed Salah,Egipto,Delantero,Liverpool,0,,0.0,1.0,0.0,Premier League,,
