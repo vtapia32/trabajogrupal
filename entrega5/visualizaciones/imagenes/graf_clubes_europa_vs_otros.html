@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "background": "#0b1324", "title": {"color": "#f8fafc", "font": "Lora", "fontSize": 15, "anchor": "start"}}, "data": {"name": "data-7e9f9a83e91d1cb63665c14f26648252"}, "mark": {"type": "bar", "cornerRadiusEnd": 4}, "encoding": {"color": {"field": "metrica_label", "legend": {"labelColor": "#e2e8f0", "labelFont": "Poppins", "titleColor": "#eab308", "titleFont": "Poppins"}, "scale": {"domain": ["Presencias en Top/Podio", "Ganadores (1.\u00ba)"], "range": ["#38bdf8", "#eab308"]}, "title": "M\u00e9trica", "type": "nominal"}, "tooltip": [{"field": "equipo", "title": "Equipo", "type": "nominal"}, {"field": "metrica_label", "title": "M\u00e9trica", "type": "nominal"}, {"field": "cantidad", "title": "Cantidad", "type": "quantitative"}], "x": {"axis": {"gridColor": "#1e293b", "labelColor": "#cbd5e1", "labelFont": "Poppins", "titleColor": "#cbd5e1", "titleFont": "Poppins"}, "field": "cantidad", "title": "Cantidad", "type": "quantitative"}, "y": {"axis": {"labelColor": "#e2e8f0", "labelFont": "Poppins"}, "field": "equipo", "sort": ["Otros equipos", "Barcelona", "Real Madrid", "Bayern M\u00fanich", "AC Milan", "Juventus", "Inter de Mil\u00e1n", "Manchester United", "Liverpool", "Paris Saint-Germain"], "title": null, "type": "nominal"}, "yOffset": {"field": "metrica_label", "type": "nominal"}}, "height": 380, "title": "Grandes de Europa vs. resto: presencias en el top y ganadores (1956\u20132025)", "width": 520, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-7e9f9a83e91d1cb63665c14f26648252": [{"equipo": "AC Milan", "metrica": "presencias_top", "cantidad": 21, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Barcelona", "metrica": "presencias_top", "cantidad": 54, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Bayern M\u00fanich", "metrica": "presencias_top", "cantidad": 24, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Inter de Mil\u00e1n", "metrica": "presencias_top", "cantidad": 14, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Juventus", "metrica": "presencias_top", "cantidad": 20, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Liverpool", "metrica": "presencias_top", "cantidad": 11, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Manchester United", "metrica": "presencias_top", "cantidad": 13, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Otros equipos", "metrica": "presencias_top", "cantidad": 88, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Paris Saint-Germain", "metrica": "presencias_top", "cantidad": 8, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "Real Madrid", "metrica": "presencias_top", "cantidad": 40, "metrica_label": "Presencias en Top/Podio"}, {"equipo": "AC Milan", "metrica": "ganadores", "cantidad": 8, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Barcelona", "metrica": "ganadores", "cantidad": 14, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Bayern M\u00fanich", "metrica": "ganadores", "cantidad": 5, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Inter de Mil\u00e1n", "metrica": "ganadores", "cantidad": 3, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Juventus", "metrica": "ganadores", "cantidad": 9, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Liverpool", "metrica": "ganadores", "cantidad": 1, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Manchester United", "metrica": "ganadores", "cantidad": 4, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Otros equipos", "metrica": "ganadores", "cantidad": 17, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Paris Saint-Germain", "metrica": "ganadores", "cantidad": 4, "metrica_label": "Ganadores (1.\u00ba)"}, {"equipo": "Real Madrid", "metrica": "ganadores", "cantidad": 12, "metrica_label": "Ganadores (1.\u00ba)"}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
