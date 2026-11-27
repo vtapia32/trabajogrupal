@@ -1,0 +1,139 @@
+import altair as alt
+import pandas as pd
+
+df = pd.read_csv(
+    "balon_de_oro_1956_2025_definitiva-v5.csv", encoding="utf-8-sig"
+)
+
+valid = df[
+    df["jugador"].notna()
+    & (~df["jugador"].astype(str).str.contains("Cancelado", case=False, na=False))
+    & (df["año"] != 2020)
+].copy()
+
+valid["año"] = pd.to_numeric(valid["año"], errors="coerce").astype(int)
+valid["posicion"] = pd.to_numeric(valid["posicion"], errors="coerce").astype(int)
+
+for col in ["gano_champions", "gano_liga_nacional", "gano_titulo_seleccion"]:
+  valid[col] = pd.to_numeric(valid[col], errors="coerce").fillna(0)
+
+anos_mundial = {
+    1958,
+    1962,
+    1966,
+    1970,
+    1974,
+    1978,
+    1982,
+    1986,
+    1990,
+    1994,
+    1998,
+    2002,
+    2006,
+    2010,
+    2014,
+    2018,
+    2023,
+}
+
+ganadores = valid[valid["posicion"] == 1].copy()
+ganadores["tipo_ano"] = ganadores["año"].apply(
+    lambda y: "Año de Mundial" if y in anos_mundial else "Año sin Mundial"
+)
+
+filas = []
+for tipo, g in ganadores.groupby("tipo_ano"):
+  n = len(g)
+  filas.extend([
+      {
+          "tipo_ano": tipo,
+          "titulo": "Título de selección",
+          "pct": round((g["gano_titulo_seleccion"] > 0).mean() * 100, 1),
+          "ganadores_con_titulo": int((g["gano_titulo_seleccion"] > 0).sum()),
+          "total_ganadores": n,
+      },
+      {
+          "tipo_ano": tipo,
+          "titulo": "Champions",
+          "pct": round((g["gano_champions"] > 0).mean() * 100, 1),
+          "ganadores_con_titulo": int((g["gano_champions"] > 0).sum()),
+          "total_ganadores": n,
+      },
+      {
+          "tipo_ano": tipo,
+          "titulo": "Liga nacional",
+          "pct": round((g["gano_liga_nacional"] > 0).mean() * 100, 1),
+          "ganadores_con_titulo": int((g["gano_liga_nacional"] > 0).sum()),
+          "total_ganadores": n,
+      },
+  ])
+
+df_mundial = pd.DataFrame(filas)
+
+graf_mundial = (
+    alt.Chart(df_mundial)
+    .mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4)
+    .encode(
+        x=alt.X(
+            "titulo:N",
+            sort=["Título de selección", "Champions", "Liga nacional"],
+            title=None,
+            axis=alt.Axis(
+                labelAngle=0, labelFont="Poppins", labelColor="#e2e8f0"
+            ),
+        ),
+        y=alt.Y(
+            "pct:Q",
+            title="% de ganadores",
+            scale=alt.Scale(domain=[0, 100]),
+            axis=alt.Axis(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#cbd5e1",
+                titleColor="#cbd5e1",
+                gridColor="#1e293b",
+            ),
+        ),
+        xOffset="tipo_ano:N",
+        color=alt.Color(
+            "tipo_ano:N",
+            title="Calendario",
+            scale=alt.Scale(
+                domain=["Año de Mundial", "Año sin Mundial"],
+                range=["#eab308", "#38bdf8"],
+            ),
+            legend=alt.Legend(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#e2e8f0",
+                titleColor="#eab308",
+            ),
+        ),
+        tooltip=[
+            alt.Tooltip("tipo_ano:N", title="Tipo de año"),
+            alt.Tooltip("titulo:N", title="Título"),
+            alt.Tooltip("pct:Q", title="% ganadores"),
+            alt.Tooltip("ganadores_con_titulo:Q", title="Ganadores con título"),
+            alt.Tooltip("total_ganadores:Q", title="Total ganadores"),
+        ],
+    )
+    .properties(
+        width=500,
+        height=320,
+        title="Ganadores con título: años de Mundial vs. años sin Mundial",
+    )
+    .configure_view(stroke=None, fill="#0b1324")
+    .configure(
+        background="#0b1324",
+        title={
+            "color": "#f8fafc",
+            "font": "Lora",
+            "fontSize": 15,
+            "anchor": "start",
+        },
+    )
+)
+
+graf_mundial.save("graf_mundial_vs_sin_mundial.html")
+graf_mundial
