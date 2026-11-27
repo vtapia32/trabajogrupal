@@ -1,0 +1,97 @@
+import altair as alt
+import pandas as pd
+
+df = pd.read_csv(
+    "balon_de_oro_1956_2025_definitiva-v5.csv", encoding="utf-8-sig"
+)
+valid = df[
+    df["jugador"].notna()
+    & (~df["jugador"].astype(str).str.contains("Cancelado", case=False, na=False))
+    & (df["año"] != 2020)
+].copy()
+
+for col in [
+    "gano_champions",
+    "gano_liga_nacional",
+    "gano_titulo_seleccion",
+    "otros_titulos",
+]:
+  valid[col] = pd.to_numeric(valid[col], errors="coerce").fillna(0)
+valid["año"] = pd.to_numeric(valid["año"], errors="coerce").astype(int)
+valid["posicion"] = pd.to_numeric(valid["posicion"], errors="coerce").astype(int)
+
+# 1. Champions vs Liga vs Selección en ganadores (1956-1999 vs 2000-2025)
+ganadores = valid[valid["posicion"] == 1].copy()
+ganadores["etapa"] = ganadores["año"].apply(
+    lambda y: "1956–1999" if y <= 1999 else "2000–2025"
+)
+
+resumen_titulos = []
+for etapa, g in ganadores.groupby("etapa"):
+  n = len(g)
+  resumen_titulos.extend([
+      {
+          "etapa": etapa,
+          "tipo": "Liga nacional",
+          "pct": round((g["gano_liga_nacional"] > 0).mean() * 100, 1),
+      },
+      {
+          "etapa": etapa,
+          "tipo": "Champions",
+          "pct": round((g["gano_champions"] > 0).mean() * 100, 1),
+      },
+      {
+          "etapa": etapa,
+          "tipo": "Título selección",
+          "pct": round((g["gano_titulo_seleccion"] > 0).mean() * 100, 1),
+      },
+  ])
+df_t1 = pd.DataFrame(resumen_titulos)
+
+graf_hallazgo = (
+    alt.Chart(df_t1)
+    .mark_bar(cornerRadiusTopLeft=4, cornerRadiusTopRight=4)
+    .encode(
+        x=alt.X("tipo:N", title=None, axis=alt.Axis(labelAngle=0)),
+        y=alt.Y("pct:Q", title="% de ganadores"),
+        color=alt.Color(
+            "etapa:N",
+            title="Etapa",
+            scale=alt.Scale(
+                domain=["1956–1999", "2000–2025"], range=["#38bdf8", "#eab308"]
+            ),
+        ),
+        xOffset="etapa:N",
+        tooltip=[
+            "etapa:N",
+            "tipo:N",
+            alt.Tooltip("pct:Q", title="% ganadores"),
+        ],
+    )
+    .properties(
+        width=460,
+        height=300,
+        title="¿Qué título acompañó a los ganadores? (1956–1999 vs. 2000–2025)",
+    )
+    .configure_view(stroke=None, fill="#0b1324")
+    .configure(
+        background="#0b1324",
+        title={"color": "#f8fafc", "font": "Lora", "fontSize": 15},
+        axis={
+            "labelColor": "#cbd5e1",
+            "titleColor": "#cbd5e1",
+            "labelFont": "Poppins",
+          "titleFont": "Poppins",
+            "gridColor": "#1e293b",
+        },
+        legend={
+            "labelColor": "#e2e8f0",
+            "titleColor": "#eab308",
+            "labelFont": "Poppins",
+            "titleFont": "Poppins",
+        },
+    )
+)
+
+graf_hallazgo.save("graf_hallazgo_titulos.html")
+graf_hallazgo
