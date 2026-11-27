@@ -1,0 +1,149 @@
+import altair as alt
+import pandas as pd
+
+df = pd.read_csv(
+    "balon_de_oro_1956_2025_definitiva-v5.csv", encoding="utf-8-sig"
+)
+
+valid = df[
+    df["jugador"].notna()
+    & (~df["jugador"].astype(str).str.contains("Cancelado", case=False, na=False))
+    & (df["año"] != 2020)
+].copy()
+
+valid["año"] = pd.to_numeric(valid["año"], errors="coerce").astype(int)
+valid["posicion"] = pd.to_numeric(valid["posicion"], errors="coerce").astype(int)
+valid["jugador_clean"] = valid["jugador"].astype(str).str.strip()
+valid["nacionalidad_clean"] = valid["nacionalidad"].astype(str).str.strip()
+
+resumen = (
+    valid.groupby(["jugador_clean", "nacionalidad_clean"], as_index=False)
+    .agg(
+        apariciones=("año", "count"),
+        ganados=("posicion", lambda s: int((s == 1).sum())),
+    )
+    .sort_values(["apariciones", "ganados"], ascending=[False, False])
+    .head(12)
+)
+
+repetidos = set(
+    valid.groupby("jugador_clean")["nacionalidad_clean"]
+    .nunique()
+    .loc[lambda s: s > 1]
+    .index
+)
+
+resumen["etiqueta_jugador"] = resumen.apply(
+    lambda r: (
+        f"{r['jugador_clean']} ({r['nacionalidad_clean']})"
+        if r["jugador_clean"] in repetidos
+        else r["jugador_clean"]
+    ),
+    axis=1,
+)
+resumen["otras_apariciones"] = resumen["apariciones"] - resumen["ganados"]
+
+orden_jugadores = resumen["etiqueta_jugador"].tolist()
+resumen["x_inicio_otras"] = resumen["ganados"]
+
+base = alt.Chart(resumen).encode(
+    y=alt.Y(
+        "etiqueta_jugador:N",
+        sort=orden_jugadores,
+        title=None,
+        axis=alt.Axis(labelFont="Poppins", labelColor="#e2e8f0"),
+    ),
+    tooltip=[
+        alt.Tooltip("etiqueta_jugador:N", title="Futbolista"),
+        alt.Tooltip("ganados:Q", title="Ganados (1.er lugar)"),
+        alt.Tooltip("otras_apariciones:Q", title="Otras apariciones en top/podio"),
+        alt.Tooltip("apariciones:Q", title="Total apariciones"),
+    ],
+)
+
+barra_ganados = (
+    base.transform_calculate(
+        x0="0",
+        x1="datum.ganados",
+        categoria="'Ganados (1.er lugar)'",
+    )
+    .mark_bar(cornerRadiusEnd=3)
+    .encode(
+        x=alt.X(
+            "x0:Q",
+            title="Apariciones en el dataset (1956–2025, excl. 2020)",
+            axis=alt.Axis(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#cbd5e1",
+                titleColor="#cbd5e1",
+                gridColor="#1e293b",
+                tickMinStep=1,
+            ),
+        ),
+        x2="x1:Q",
+        color=alt.Color(
+            "categoria:N",
+            title="Resultado",
+            scale=alt.Scale(
+                domain=[
+                    "Ganados (1.er lugar)",
+                    "Otras apariciones en top/podio",
+                ],
+                range=["#eab308", "#38bdf8"],
+            ),
+            legend=alt.Legend(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#e2e8f0",
+                titleColor="#eab308",
+            ),
+        ),
+    )
+)
+
+barra_otras = (
+    base.transform_filter("datum.otras_apariciones > 0")
+    .transform_calculate(
+        x0="datum.ganados",
+        x1="datum.apariciones",
+        categoria="'Otras apariciones en top/podio'",
+    )
+    .mark_bar(cornerRadiusEnd=3)
+    .encode(
+        x="x0:Q",
+        x2="x1:Q",
+        color=alt.Color(
+            "categoria:N",
+            scale=alt.Scale(
+                domain=[
+                    "Ganados (1.er lugar)",
+                    "Otras apariciones en top/podio",
+                ],
+                range=["#eab308", "#38bdf8"],
+            ),
+        ),
+    )
+)
+
+graf_apariciones = (
+    alt.layer(barra_ganados, barra_otras)
+    .properties(
+        width=540,
+        height=380,
+        title="Futbolistas con más apariciones y veces que ganaron",
+    )
+    .configure_view(stroke=None, fill="#0b1324")
+    .configure(
+        background="#0b1324",
+        title={
+            "color": "#f8fafc",
+            "font": "Lora",
+            "fontSize": 15,
+            "anchor": "start",
+        },
+    )
+)
+
+graf_apariciones.save("graf_top_apariciones_ganados.html")
+graf_apariciones
