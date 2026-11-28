@@ -25,3 +25,41 @@ A partir de esas preguntas organizamos las visualizaciones. Cada gráfico busca 
 Finalmente, el *wireframe* nos permitió ordenar todos estos contenidos para que la historia tuviera una continuidad. Comenzamos con una introducción al premio y sus principales características, para luego avanzar hacia el análisis de la Champions League, la influencia de los mundiales y el protagonismo de Messi y Cristiano Ronaldo, antes de llegar a las conclusiones.
 
 La implementación de la webstory reunió ese trabajo de investigación, redacción y diseño en una plataforma adaptable a distintos dispositivos. El objetivo fue que los textos y las visualizaciones funcionaran en conjunto, permitiendo que el lector pudiera explorar los datos por su cuenta, pero sin perder de vista la pregunta central del proyecto: ¿realmente la Champions League es tan determinante para ganar el Balón de Oro?
+
+## Uso de Inteligencia Artificial
+
+El principal uso de IA durante la entrega fue para elaborar los scripts de Google Colab y así lograr los gráficos que teníamos en mente desde un inicio.
+
+Además, utilizamos inteligencia artificial para elaborar la página, con Google AI Studio, y para mejorar la redacción y corregir la ortografía de los textos que aparecen en ella.
+
+No tuvimos mayores complicaciones, pero fuimos arreglando la página web original que nos entregó Google AI Studio, cambiando gráficos, colores de palabras y datos erróneos.
+
+### Prompts utilizados
+
+A continuación, los prompts utilizados para llegar al resultado final de la página:
+
+**1. Implementación inicial de la Webstory**
+
+> Implementa mi historia sobre (el Balón de Oro) con el boceto adjunto. Sigue su orden. Usa el título (70 podios), la bajada (La Champions no manda por sí sola en la historia del Balón de Oro) y mis párrafos enviados en el documento (A) según corresponda y si falta algo, rellena con algo que tenga sentido.
+>
+> Crea gráficos basándote en el orden del boceto y cita a France Football. Conserva los valores, las etiquetas y las unidades. Pregúntame si falta algún dato.
+>
+> Aplica mi guía de marca de colores (colores, tipografía y estilo de los gráficos). Entrega un index.html que abra por sí solo en el navegador, con CSS y JavaScript integrados, sin React, servidor ni claves de API.
+
+**2. Eliminación de gráficos**
+
+> Elimina estos gráficos.
+
+**3. Reemplazo de artículo**
+
+> Este article reemplázalo por el que adjunté.
+
+**4. Corrección de información**
+
+> Elimina este cuadro, ya que ese Balón de Oro no contabiliza el Mundial.
+
+**5. Correcciones de texto y diseño**
+
+> Cambia ese texto por: "En 2020 por primera y única vez se canceló la edición debido a la pandemia del COVID-19".
+>
+> Cambia el color de la palabra France Football al mismo del resto de palabras para que no se pierda en el fondo.
