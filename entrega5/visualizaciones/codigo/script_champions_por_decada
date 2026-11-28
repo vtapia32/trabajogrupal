@@ -1,0 +1,154 @@
+import altair as alt
+import pandas as pd
+
+df = pd.read_csv(
+    "balon_de_oro_1956_2025_definitiva-v5.csv", encoding="utf-8-sig"
+)
+
+valid = df[
+    df["jugador"].notna()
+    & (~df["jugador"].astype(str).str.contains("Cancelado", case=False, na=False))
+    & (df["año"] != 2020)
+].copy()
+
+valid["año"] = pd.to_numeric(valid["año"], errors="coerce").astype(int)
+valid["posicion"] = pd.to_numeric(valid["posicion"], errors="coerce").astype(int)
+valid["gano_champions"] = pd.to_numeric(
+    valid["gano_champions"], errors="coerce"
+).fillna(0)
+
+ganadores = valid[valid["posicion"] == 1].copy()
+
+ganadores["decada_inicio"] = (ganadores["año"] // 10) * 10
+ganadores["decada"] = ganadores["decada_inicio"].astype(str) + "s"
+
+resumen_decadas = (
+    ganadores.groupby(["decada_inicio", "decada"], as_index=False)
+    .agg(
+        total_ganadores=("año", "count"),
+        ganaron_champions=("gano_champions", lambda s: int((s > 0).sum())),
+    )
+    .sort_values("decada_inicio")
+)
+
+orden_decadas = resumen_decadas["decada"].tolist()
+
+
+eje_x = alt.X(
+    "decada:N",
+    sort=orden_decadas,
+    title=None,
+    axis=alt.Axis(
+        labelAngle=0,
+        labelFont="Poppins",
+        labelFontSize=12,
+        labelColor="#e2e8f0",
+        ticks=False,
+        domain=False,
+    ),
+)
+
+eje_y = alt.Y(
+    "total_ganadores:Q",
+    title=None,
+    scale=alt.Scale(domain=[0, 11]),
+    axis=alt.Axis(
+        values=[0, 5, 10],
+        labelFont="Poppins",
+        labelFontSize=11,
+        labelColor="#94a3b8",
+        gridColor="#1e293b",
+        ticks=False,
+        domain=False,
+    ),
+)
+
+barra_fondo = (
+    alt.Chart(resumen_decadas)
+    .mark_bar(
+        color="#23304d",
+        cornerRadiusTopLeft=4,
+        cornerRadiusTopRight=4,
+        size=46,
+    )
+    .encode(
+        x=eje_x,
+        y=eje_y,
+        tooltip=[
+            alt.Tooltip("decada:N", title="Década"),
+            alt.Tooltip("total_ganadores:Q", title="Ganadores en la década"),
+            alt.Tooltip(
+                "ganaron_champions:Q", title="Ganaron Champions ese año"
+            ),
+        ],
+    )
+)
+
+barra_oro = (
+    alt.Chart(resumen_decadas)
+    .mark_bar(
+        color="#eab308",
+        cornerRadiusTopLeft=4,
+        cornerRadiusTopRight=4,
+        size=46,
+    )
+    .encode(
+        x=eje_x,
+        y=alt.Y("ganaron_champions:Q", scale=alt.Scale(domain=[0, 11])),
+        tooltip=[
+            alt.Tooltip("decada:N", title="Década"),
+            alt.Tooltip(
+                "ganaron_champions:Q", title="Ganaron Champions ese año"
+            ),
+            alt.Tooltip("total_ganadores:Q", title="Ganadores en la década"),
+        ],
+    )
+)
+
+resumen_decadas["y_texto"] = resumen_decadas["ganaron_champions"].apply(
+    lambda v: float(v) + 0.35 if v > 0 else 0.35
+)
+
+etiquetas = (
+    alt.Chart(resumen_decadas)
+    .mark_text(
+        font="Poppins",
+        fontSize=12,
+        fontWeight="bold",
+        color="#f8fafc",
+        baseline="bottom",
+    )
+    .encode(
+        x=eje_x,
+        y=alt.Y("y_texto:Q", scale=alt.Scale(domain=[0, 11])),
+        text="ganaron_champions:Q",
+    )
+)
+
+graf_champions_decada = (
+    alt.layer(barra_fondo, barra_oro, etiquetas)
+    .properties(
+        width=760,
+        height=310,
+        title=alt.TitleParams(
+            text="Ganadores del Balón de Oro que también ganaron la Champions",
+            subtitle=(
+                "Por década · cantidad total de ganadores (fondo) y los que"
+                " levantaron la Champions ese año (oro)"
+            ),
+            font="Lora",
+            fontSize=17,
+            color="#f8fafc",
+            subtitleFont="Poppins",
+            subtitleFontSize=12,
+            subtitleColor="#94a3b8",
+            anchor="start",
+            offset=14,
+        ),
+    )
+    .configure_view(stroke=None, fill="#0b1324")
+    .configure(background="#0b1324")
+)
+
+graf_champions_decada.save("graf_champions_por_decada.html")
+graf_champions_decada
