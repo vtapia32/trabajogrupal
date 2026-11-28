@@ -3,46 +3,43 @@ import pandas as pd
 import altair as alt
 from google.colab import files
 
-# Subir el archivo CSV
 uploaded = files.upload()
 
-# Leer el archivo
 nombre_archivo = next(iter(uploaded))
 df = pd.read_csv(nombre_archivo, encoding="utf-8-sig")
 
-# Revisar los primeros registros
 display(df.head())
-# Excluir las filas correspondientes a la edición cancelada de 2020
+
 datos = df[df["jugador"] != "Cancelado (COVID-19)"].copy()
 
-# Eliminar registros sin posición de cancha
+
 datos = datos.dropna(subset=["posicion_cancha"])
 
-# Definir el orden de las posiciones
+
 orden = ["Delantero", "Mediocampista", "Defensor", "Arquero"]
 
-# Contar todas las apariciones
+
 apariciones = (
     datos["posicion_cancha"]
     .value_counts()
     .reindex(orden, fill_value=0)
 )
 
-# Contar ganadores (posición 1)
+
 ganadores = (
     datos[datos["posicion"] == 1]["posicion_cancha"]
     .value_counts()
     .reindex(orden, fill_value=0)
 )
 
-# Crear tabla de resultados
+
 resultados = pd.DataFrame({
     "Posición": orden,
     "Apariciones": apariciones.values,
     "Ganadores": ganadores.values
 })
 
-# Calcular porcentajes dentro de cada grupo
+
 resultados["% Apariciones"] = (
     resultados["Apariciones"] / resultados["Apariciones"].sum() * 100
 )
@@ -60,7 +57,7 @@ grafico_datos = resultados.melt(
     value_name="Porcentaje"
 )
 
-# Agregar cantidades absolutas para los tooltips
+
 cantidades = resultados.melt(
     id_vars="Posición",
     value_vars=["Apariciones", "Ganadores"],
