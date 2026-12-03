@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}, "background": "#0b1324", "title": {"color": "#f8fafc", "font": "Lora", "fontSize": 15, "anchor": "start"}}, "layer": [{"mark": {"type": "bar", "cornerRadiusEnd": 3}, "encoding": {"color": {"field": "categoria", "legend": {"labelColor": "#e2e8f0", "labelFont": "Poppins", "titleColor": "#eab308", "titleFont": "Poppins"}, "scale": {"domain": ["Ganados (1.er lugar)", "Otras apariciones en top/podio"], "range": ["#eab308", "#38bdf8"]}, "title": "Resultado", "type": "nominal"}, "tooltip": [{"field": "etiqueta_jugador", "title": "Futbolista", "type": "nominal"}, {"field": "ganados", "title": "Ganados (1.er lugar)", "type": "quantitative"}, {"field": "otras_apariciones", "title": "Otras apariciones en top/podio", "type": "quantitative"}, {"field": "apariciones", "title": "Total apariciones", "type": "quantitative"}], "x": {"axis": {"gridColor": "#1e293b", "labelColor": "#cbd5e1", "labelFont": "Poppins", "tickMinStep": 1, "titleColor": "#cbd5e1", "titleFont": "Poppins"}, "field": "x0", "title": "Apariciones en el dataset (1956\u20132025, excl. 2020)", "type": "quantitative"}, "x2": {"field": "x1"}, "y": {"axis": {"labelColor": "#e2e8f0", "labelFont": "Poppins"}, "field": "etiqueta_jugador", "sort": ["Lionel Messi", "Cristiano Ronaldo", "Zinedine Zidane", "Michel Platini", "Franz Beckenbauer", "Andriy Shevchenko", "Xavi Hern\u00e1ndez", "Johan Cruyff", "Gerd Muller", "Luis Su\u00e1rez (Espa\u00f1a)", "Raymond Kopa", "Andr\u00e9s Iniesta"], "title": null, "type": "nominal"}}, "transform": [{"calculate": "0", "as": "x0"}, {"calculate": "datum.ganados", "as": "x1"}, {"calculate": "'Ganados (1.er lugar)'", "as": "categoria"}]}, {"mark": {"type": "bar", "cornerRadiusEnd": 3}, "encoding": {"color": {"field": "categoria", "scale": {"domain": ["Ganados (1.er lugar)", "Otras apariciones en top/podio"], "range": ["#eab308", "#38bdf8"]}, "type": "nominal"}, "tooltip": [{"field": "etiqueta_jugador", "title": "Futbolista", "type": "nominal"}, {"field": "ganados", "title": "Ganados (1.er lugar)", "type": "quantitative"}, {"field": "otras_apariciones", "title": "Otras apariciones en top/podio", "type": "quantitative"}, {"field": "apariciones", "title": "Total apariciones", "type": "quantitative"}], "x": {"field": "x0", "type": "quantitative"}, "x2": {"field": "x1"}, "y": {"axis": {"labelColor": "#e2e8f0", "labelFont": "Poppins"}, "field": "etiqueta_jugador", "sort": ["Lionel Messi", "Cristiano Ronaldo", "Zinedine Zidane", "Michel Platini", "Franz Beckenbauer", "Andriy Shevchenko", "Xavi Hern\u00e1ndez", "Johan Cruyff", "Gerd Muller", "Luis Su\u00e1rez (Espa\u00f1a)", "Raymond Kopa", "Andr\u00e9s Iniesta"], "title": null, "type": "nominal"}}, "transform": [{"filter": "datum.otras_apariciones > 0"}, {"calculate": "datum.ganados", "as": "x0"}, {"calculate": "datum.apariciones", "as": "x1"}, {"calculate": "'Otras apariciones en top/podio'", "as": "categoria"}]}], "data": {"name": "data-fd1f66d99090fde419d67dd87e55f6c2"}, "height": 380, "title": "Futbolistas con m\u00e1s apariciones y veces que ganaron", "width": 540, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-fd1f66d99090fde419d67dd87e55f6c2": [{"jugador_clean": "Lionel Messi", "nacionalidad_clean": "Argentina", "apariciones": 15, "ganados": 8, "etiqueta_jugador": "Lionel Messi", "otras_apariciones": 7, "x_inicio_otras": 8}, {"jugador_clean": "Cristiano Ronaldo", "nacionalidad_clean": "Portugal", "apariciones": 13, "ganados": 5, "etiqueta_jugador": "Cristiano Ronaldo", "otras_apariciones": 8, "x_inicio_otras": 5}, {"jugador_clean": "Zinedine Zidane", "nacionalidad_clean": "Francia", "apariciones": 6, "ganados": 1, "etiqueta_jugador": "Zinedine Zidane", "otras_apariciones": 5, "x_inicio_otras": 1}, {"jugador_clean": "Michel Platini", "nacionalidad_clean": "Francia", "apariciones": 5, "ganados": 3, "etiqueta_jugador": "Michel Platini", "otras_apariciones": 2, "x_inicio_otras": 3}, {"jugador_clean": "Franz Beckenbauer", "nacionalidad_clean": "Alemania", "apariciones": 5, "ganados": 2, "etiqueta_jugador": "Franz Beckenbauer", "otras_apariciones": 3, "x_inicio_otras": 2}, {"jugador_clean": "Andriy Shevchenko", "nacionalidad_clean": "Ucrania", "apariciones": 5, "ganados": 1, "etiqueta_jugador": "Andriy Shevchenko", "otras_apariciones": 4, "x_inicio_otras": 1}, {"jugador_clean": "Xavi Hern\u00e1ndez", "nacionalidad_clean": "Espa\u00f1a", "apariciones": 5, "ganados": 0, "etiqueta_jugador": "Xavi Hern\u00e1ndez", "otras_apariciones": 5, "x_inicio_otras": 0}, {"jugador_clean": "Johan Cruyff", "nacionalidad_clean": "Paises Bajos", "apariciones": 4, "ganados": 3, "etiqueta_jugador": "Johan Cruyff", "otras_apariciones": 1, "x_inicio_otras": 3}, {"jugador_clean": "Gerd Muller", "nacionalidad_clean": "Alemania", "apariciones": 4, "ganados": 1, "etiqueta_jugador": "Gerd Muller", "otras_apariciones": 3, "x_inicio_otras": 1}, {"jugador_clean": "Luis Su\u00e1rez", "nacionalidad_clean": "Espa\u00f1a", "apariciones": 4, "ganados": 1, "etiqueta_jugador": "Luis Su\u00e1rez (Espa\u00f1a)", "otras_apariciones": 3, "x_inicio_otras": 1}, {"jugador_clean": "Raymond Kopa", "nacionalidad_clean": "Francia", "apariciones": 4, "ganados": 1, "etiqueta_jugador": "Raymond Kopa", "otras_apariciones": 3, "x_inicio_otras": 1}, {"jugador_clean": "Andr\u00e9s Iniesta", "nacionalidad_clean": "Espa\u00f1a", "apariciones": 4, "ganados": 0, "etiqueta_jugador": "Andr\u00e9s Iniesta", "otras_apariciones": 4, "x_inicio_otras": 0}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
