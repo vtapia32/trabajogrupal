@@ -1,0 +1,162 @@
+import altair as alt
+import pandas as pd
+
+df = pd.read_csv(
+    "balon_de_oro_1956_2025_definitiva-v5.csv", encoding="utf-8-sig"
+)
+valid = df[
+    df["jugador"].notna()
+    & (~df["jugador"].astype(str).str.contains("Cancelado", case=False, na=False))
+    & (df["año"] != 2020)
+].copy()
+
+valid["año"] = pd.to_numeric(valid["año"], errors="coerce").astype(int)
+valid["posicion"] = pd.to_numeric(valid["posicion"], errors="coerce").astype(int)
+valid["jugo_en_mas_de_un_club"] = (
+    pd.to_numeric(valid["jugo_en_mas_de_un_club"], errors="coerce")
+    .fillna(0)
+    .astype(int)
+)
+
+
+def normalizar_club(c):
+  s = str(c or "").strip()
+  if not s:
+    return None
+  mapa = {
+      "milan": "AC Milan",
+      "ac milan": "AC Milan",
+      "bayern munich": "Bayern Múnich",
+      "bayern múnich": "Bayern Múnich",
+      "bayern": "Bayern Múnich",
+      "inter de milan": "Inter de Milán",
+      "inter de milán": "Inter de Milán",
+      "inter milan": "Inter de Milán",
+      "psg": "Paris Saint-Germain",
+      "paris saint-germain": "Paris Saint-Germain",
+      "manchester utd": "Manchester United",
+      "manchester united": "Manchester United",
+      "man utd": "Manchester United",
+  }
+  return mapa.get(s.lower(), s)
+
+
+principales_europa = {
+    "Barcelona",
+    "Real Madrid",
+    "Bayern Múnich",
+    "AC Milan",
+    "Juventus",
+    "Inter de Milán",
+    "Manchester United",
+    "Liverpool",
+    "Paris Saint-Germain",
+}
+
+registros = []
+for _, r in valid.iterrows():
+  es_ganador = int(r["posicion"] == 1)
+  c_main = normalizar_club(r["club_en_ese_año"])
+  if c_main:
+    registros.append({
+        "equipo": (
+            c_main if c_main in principales_europa else "Otros equipos"
+        ),
+        "es_ganador": es_ganador,
+    })
+  if r["jugo_en_mas_de_un_club"] == 1 and pd.notna(r["otros_clubes"]):
+    for parte in str(r["otros_clubes"]).split("/"):
+      for sub in parte.split(","):
+        c_extra = normalizar_club(sub)
+        if c_extra:
+          registros.append({
+              "equipo": (
+                  c_extra if c_extra in principales_europa else "Otros equipos"
+              ),
+              "es_ganador": es_ganador,
+          })
+
+resumen = (
+    pd.DataFrame(registros)
+    .groupby("equipo", as_index=False)
+    .agg(
+        presencias_top=("es_ganador", "count"), ganadores=("es_ganador", "sum")
+    )
+)
+
+largo = resumen.melt(
+    id_vars="equipo",
+    value_vars=["presencias_top", "ganadores"],
+    var_name="metrica",
+    value_name="cantidad",
+)
+largo["metrica_label"] = largo["metrica"].map(
+    {"presencias_top": "Presencias en Top/Podio", "ganadores": "Ganadores (1.º)"}
+)
+
+orden_equipos = (
+    resumen.sort_values("presencias_top", ascending=False)["equipo"]
+    .tolist()
+)
+
+graf_clubes_grupo = (
+    alt.Chart(largo)
+    .mark_bar(cornerRadiusEnd=4)
+    .encode(
+        y=alt.Y(
+            "equipo:N",
+            sort=orden_equipos,
+            title=None,
+            axis=alt.Axis(labelFont="Poppins", labelColor="#e2e8f0"),
+        ),
+        x=alt.X(
+            "cantidad:Q",
+            title="Cantidad",
+            axis=alt.Axis(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#cbd5e1",
+                titleColor="#cbd5e1",
+                gridColor="#1e293b",
+            ),
+        ),
+        yOffset="metrica_label:N",
+        color=alt.Color(
+            "metrica_label:N",
+            title="Métrica",
+            scale=alt.Scale(
+                domain=["Presencias en Top/Podio", "Ganadores (1.º)"],
+                range=["#38bdf8", "#eab308"],
+            ),
+            legend=alt.Legend(
+                labelFont="Poppins",
+                titleFont="Poppins",
+                labelColor="#e2e8f0",
+                titleColor="#eab308",
+            ),
+        ),
+        tooltip=[
+            alt.Tooltip("equipo:N", title="Equipo"),
+            alt.Tooltip("metrica_label:N", title="Métrica"),
+            alt.Tooltip("cantidad:Q", title="Cantidad"),
+        ],
+    )
+    .properties(
+        width=520,
+        height=380,
+        title="Grandes de Europa vs. resto: presencias en el top y ganadores (1956–2025)",
+    )
+    .configure_view(stroke=None, fill="#0b1324")
+    .configure(
+        background="#0b1324",
+        title={
+            "color": "#f8fafc",
+            "font": "Lora",
+            "fontSize": 15,
+            "anchor": "start",
+        },
+    )
+)
+
+graf_clubes_grupo.save("graf_clubes_europa_vs_otros.html")
+graf_clubes_grupo
