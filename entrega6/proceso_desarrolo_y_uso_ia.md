@@ -8,7 +8,7 @@ Investigación y recolección de datos: Definición del objeto de estudio (70 ed
 
 Prototipado y visualización: Análisis exploratorio de los datos y diseño de los gráficos estadísticos utilizando Python (con la librería Altair) en Google Colab.
 
-Diseño de la información y wireframe: Creación de la estructura narrativa, definición del recorrido del usuario, jerarquía tipográfica (Lora y Poppins), paleta de colores editorial (azul oscuro y acentos dorados) y maquetación en wireframes.
+Diseño de la información: Creación de la estructura narrativa, definición del recorrido del usuario, jerarquía tipográfica (Lora y Poppins), paleta de colores editorial (azul oscuro y acentos dorados) y maquetación en wireframes.
 
 Implementación técnica: Desarrollo de la interfaz web responsiva utilizando HTML, CSS y JavaScript, apoyándose en herramientas de IA para optimizar la estructura de código, y posterior despliegue público mediante GitHub Pages.
 
@@ -131,3 +131,11 @@ Arriba de este gráfico agrega el siguiente párrafo "Entre 1956 y 1999, solo 10
 El caso más llamativo llegó en los años 90: ninguno de los diez ganadores de esa década pertenecía al equipo que había conquistado la Copa de Europa en el mismo año. Figuras como Lothar Matthäus y Zinedine Zidane fueron reconocidas tras destacar con sus selecciones, mientras el fútbol italiano también tuvo un papel importante en las votaciones.
 
 La tendencia cambió con el nuevo siglo. Entre 2000 y 2025, 11 de los 25 ganadores, un 44%, sí conquistaron la Champions League durante el mismo año. Su influencia en el premio aumentó, pero no llegó a convertirse en una condición indispensable: más de la mitad de los galardonados siguieron ganando sin levantar la copa."
+
+Agrega en el footer de la página, de manera discreta y elegante, el siguiente texto: "Andrés Vidal, Vicente Tapia - Narración gráfica 2026-2" Mantén la estética visual actual del proyecto, respetando la tipografía, la paleta de colores y el diseño del sitio. Ubícalo en la parte inferior del footer, con un tamaño de letra pequeño pero legible y una alineación coherente con el resto de los elementos. No modifiques ningún otro texto, gráfico, sección ni elemento de la página. Conserva intacto el diseño y la funcionalidad actuales.
+
+Cambia ese logo por el archivo adjunto.
+
+Agrega este enlace en un hipervínculo que diga "Link de repositorio" que el texto respete la tipografía y colores.
+
+Déjamelo en un archivo html, css y java.
